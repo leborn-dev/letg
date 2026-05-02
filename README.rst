@@ -1,3 +1,11 @@
+.. note::
+
+   This is **LeTG**, a `Leborn <https://github.com/leborn-dev>`_ fork of TurboGears.
+   We are reviving this project for the AI era.
+   See ``LEBORN.md`` and ``NOTICE`` for details.
+
+----
+
 TurboGears
 ==========
 
